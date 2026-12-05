@@ -22,6 +22,9 @@ Output the updated `assets/css/components/tables-accordion.css`, `assets/css/lay
 
 
 
+
+
+
 Apply a targeted fix to `assets/css/components/modal-search.css`, `assets/css/core/reset.css`, and `assets/css/layout/navbar.css` so all modals (both the **Engine Spec Inspector Modal** and the **`Ctrl+K` Command Search Modal**) have smooth, responsive internal scrolling on every screen size:
 
 1. **Responsive Scrollable Modals (`assets/css/components/modal-search.css`):**
@@ -66,3 +69,28 @@ Output the updated `assets/css/layout/sections.css`, `assets/css/components/card
 
 
 
+
+
+
+
+
+
+
+Update every canonical URL, Open Graph tag, JSON-LD schema URL, `sitemap.xml`, `robots.txt`, and `README.md` across the entire repository to use our exact live production base URL: `https://rayaantasnim.github.io/Arithmo-AI/` (replacing any `arithmo-edge.github.io/arithmo-ai` references):
+
+1. **All 5 HTML `<head>` Canonical, Open Graph & JSON-LD URLs:**
+   - `index.html`: `https://rayaantasnim.github.io/Arithmo-AI/`
+   - `routing/index.html`: `https://rayaantasnim.github.io/Arithmo-AI/routing/`
+   - `engines/index.html`: `https://rayaantasnim.github.io/Arithmo-AI/engines/`
+   - `usage/index.html`: `https://rayaantasnim.github.io/Arithmo-AI/usage/`
+   - `security/index.html`: `https://rayaantasnim.github.io/Arithmo-AI/security/`
+   - Ensure `<link rel="canonical">`, `<meta property="og:url">`, `<meta property="og:image">`, `<meta name="twitter:image">`, and all `@graph` JSON-LD `url` / `@id` / `BreadcrumbList` item URLs match `https://rayaantasnim.github.io/Arithmo-AI/...` cleanly.
+
+2. **`sitemap.xml` & `robots.txt`:**
+   - Update all 5 `<loc>` entries in `sitemap.xml` to `https://rayaantasnim.github.io/Arithmo-AI/`, `/routing/`, `/engines/`, `/usage/`, and `/security/`.
+   - Update the `Sitemap:` directive in `robots.txt` to `Sitemap: https://rayaantasnim.github.io/Arithmo-AI/sitemap.xml`.
+
+3. **`README.md`:**
+   - Update the live site links and endpoint table to `https://rayaantasnim.github.io/Arithmo-AI/`.
+
+Output the updated `sitemap.xml`, `robots.txt`, `README.md`, and the patched `<head>` blocks for all 5 HTML files.
